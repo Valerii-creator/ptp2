@@ -1,0 +1,5 @@
+{
+  "name": "Financial Dashboard",
+  "description": "A dashboard visualizing financial data for sales, profit, cash flow, and expenses based on provided data.",
+  "requestFramePermissions": []
+}
